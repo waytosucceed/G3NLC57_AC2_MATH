@@ -1,0 +1,92 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": "Round to the nearest dollar.<br><img width='30%' src='./question/6.png'/>",
+    "options": ["$2", "$3", "$1", "$4"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q2",
+    "question": "Round to the nearest dollar.<br><img width='30%' src='./question/7.png'/>",
+    "options": ["$6", "$7", "$8", "$5"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q3",
+    "question": "Round to the nearest dollar.<br><img width='30%' src='./question/8.png'/>",
+    "options": ["$7", "$8", "$9", "$6"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q4",
+    "question": "Round to the nearest dollar.<br><img width='30%' src='./question/9.png'/>",
+    "options": ["$7", "$8", "$9", "$6"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q5",
+    "question": "Round to the nearest dollar.<br><img width='30%' src='./question/10.png'/>",
+    "options": ["$2", "$3", "$1", "$4"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q6",
+    "question": "Round to the nearest dollar.<br><img width='30%' src='./question/11.png'/>",
+    "options": ["$2", "$3", "$4", "$5"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q7",
+    "question": "Round to the nearest dollar.<br><img width='30%' src='./question/12.png'/>",
+    "options": ["$9", "$10", "$11", "$8"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q8",
+    "question": "Round to the nearest dollar.<br><img width='30%' src='./question/13.png'/>",
+    "options": ["$9", "$10", "$11", "$8"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q9",
+    "question": "Estimate the total cost.<br><img width='40%' src='./question/14.png'/>",
+    "options": ["$3", "$4", "$5", "$6"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q10",
+    "question": "Estimate the total cost.<br><img width='40%' src='./question/15.png'/>",
+    "options": ["$10", "$11", "$12", "$13"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q11",
+    "question": "Estimate the total cost.<br><img width='40%' src='./question/16.png'/>",
+    "options": ["$9", "$8", "$11", "$10"],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q12",
+    "question": "Estimate the total cost.<br><img width='40%' src='./question/17.png'/>",
+    "options": ["$4", "$5", "$6", "$7"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q13",
+    "question": "Estimate total.<br><img width='50%' src='./question/18.png'/>",
+    "options": ["$17", "$19", "$18", "$20"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q14",
+    "question": "Estimate the total cost.<br><img width='50%' src='./question/19.png'/>",
+    "options": ["$24", "$25", "$26", "$27"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q15",
+    "question": "Estimate the total outcome.<br><img width='50%' src='./question/20.png'/>",
+    "options": ["$5", "$6", "$7", "$8"],
+    "correct": 2
+  }
+]
